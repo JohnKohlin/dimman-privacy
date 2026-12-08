@@ -42,6 +42,9 @@
   <li>Spelet visar hur många spelare som har hittat ett träd, och vilka arter spelarna har mött under veckan. För det skickar appen en gång per dygn, vid en slumpad tid medan appen är öppen, en lista med id-nummer för de träd du har hittat sedan förra gången och vilka arter du har mött.</li>
   <li>Listan skickas utan konto och utan något id för dig eller telefonen, även om du är inloggad, och utan positioner eller tider. Servern lägger bara ihop siffrorna och kan inte se vem som skickade dem. Siffror under 3 visas aldrig.</li>
   <li>Ett träds id pekar ut ett träd i kommunen. Därför skickas trädlistan först efter ett dygn och i slumpad ordning, så att den inte avslöjar när du var där. Som alla anslutningar till en server når förfrågan servern från din IP-adress; vår leverantör Supabase kan spara den en kort tid i sina vanliga driftloggar. Vi använder den inte.</li>
+  <li>Samma lista innehåller vilka sällsynta besök du har mött (ett besök är samma för alla spelare i kommunen och pekar inte ut var du var), så att spelet kan visa hur många som såg det.</li>
+  <li>Veckans gemensamma mål räknas fram på servern av summorna ovan och av antalet ringmärkningar och planteringar i kommunen. Appen hämtar bara totalsiffrorna; om du har bidragit räknas ut på telefonen.</li>
+  <li>Utrustning, expeditioner och vilka sällsynta besök du har mött sparas bara på telefonen.</li>
   <li>Bilder du tar av ”Mitt träd” sparas bara på telefonen.</li>
 </ul>
 
@@ -101,6 +104,9 @@
   <li>The game shows how many players have found a tree, and which species players met this week. For this, once a day at a random time while the app is open, the app sends a list of the ids of the trees you have found since last time and the species you have met.</li>
   <li>The list is sent without an account and without any id for you or your phone, even when you are signed in, and without positions or times. The server only adds up the numbers and cannot tell who sent them. Numbers below 3 are never shown.</li>
   <li>A tree's id points to one tree in the municipality. That is why the list is only sent after a day, in random order, so it does not reveal when you were there. Like any connection to a server, the request reaches the server from your IP address; our provider Supabase may keep it for a short time in its standard operational logs. We do not use it.</li>
+  <li>The same list includes the rare visits you have met (a visit is the same for every player in the municipality and does not reveal where you were), so the game can show how many saw it.</li>
+  <li>The weekly shared goal is worked out on the server from the totals above and the number of rings and plantings in the municipality. The app only fetches the totals; whether you took part is worked out on your phone.</li>
+  <li>Equipment, expeditions and the rare visits you have met are stored only on your phone.</li>
   <li>Photos you take of "My tree" stay on your phone.</li>
 </ul>
 
